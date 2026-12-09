@@ -17,7 +17,7 @@ import net.minecraft.tags.EntityTypeTags;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.attributes.Attributes;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 
 public class NoFall extends Module {
    private static final double DEFAULT_DOUBLE = 1.0E-8;

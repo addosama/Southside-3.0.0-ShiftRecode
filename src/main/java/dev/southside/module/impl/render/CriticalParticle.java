@@ -5,8 +5,8 @@ import dev.southside.event.Stage;
 import dev.southside.event.events.EntityEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.utils.NumberValue;
-import dev.southside.utils.ModeValue;
+import dev.southside.module.values.impl.NumberValue;
+import dev.southside.module.values.impl.ModeValue;
 
 public class CriticalParticle extends Module {
    public final ModeValue mode = new ModeValue("Mode", "Both", "Crit", "Enchant", "Both");

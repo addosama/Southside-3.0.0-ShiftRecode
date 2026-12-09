@@ -6,11 +6,11 @@ import dev.southside.event.Stage;
 import dev.southside.event.events.StateEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.utils.TimerSpeedManager;
 import net.minecraft.world.entity.player.Player;
 import dev.southside.utils.EntityTargetUtils;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 
 public class TimerRange extends Module {
    public final NumberValue range = new NumberValue("Range", 3.0, 3.0, 6.0, 0.02);

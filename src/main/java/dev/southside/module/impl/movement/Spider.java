@@ -4,7 +4,7 @@ import dev.southside.event.EventTarget;
 import dev.southside.event.events.XEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.utils.ModeValue;
+import dev.southside.module.values.impl.ModeValue;
 import net.minecraft.util.Mth;
 
 public class Spider extends Module {

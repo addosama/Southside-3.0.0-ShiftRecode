@@ -8,7 +8,7 @@ import dev.southside.event.events.HandEvent;
 import dev.southside.event.events.StateEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.utils.AttackTracker;
 import dev.southside.utils.EnchantmentUtils;
 import dev.southside.utils.PacketUtils;
@@ -28,7 +28,7 @@ import net.minecraft.world.item.component.ItemAttributeModifiers;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 import dev.southside.utils.InventoryUtils;
 
 public class AutoTool extends Module {

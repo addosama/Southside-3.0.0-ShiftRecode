@@ -5,7 +5,7 @@ import dev.southside.module.Category;
 import dev.southside.module.Module;
 import dev.southside.render.GlHelper;
 import dev.southside.render.MotionBlurRenderer;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 import java.util.Map;
 
 public final class MotionBlur extends Module {

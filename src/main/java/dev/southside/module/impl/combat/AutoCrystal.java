@@ -8,7 +8,7 @@ import dev.southside.utils.ValuePair;
 import dev.southside.utils.BoxRaytraceUtils;
 import dev.southside.utils.AimPointUtils;
 import dev.southside.utils.PacketUtils;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 import dev.southside.utils.RotationManager;
 import dev.southside.utils.BlockLookUtils;
 import dev.southside.utils.Rotation;

@@ -1,4 +1,4 @@
-package dev.southside.utils;
+package dev.southside.module.values.impl;
 
 import cc.polyfrost.oneconfig.config.core.OneColor;
 import cc.polyfrost.oneconfig.config.data.OptionType;

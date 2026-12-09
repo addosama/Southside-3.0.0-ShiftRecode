@@ -4,7 +4,7 @@ import dev.southside.event.EventTarget;
 import dev.southside.event.events.MinecraftClientEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.utils.PacketUtils;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -17,7 +17,7 @@ import net.minecraft.world.InteractionResult.SwingSource;
 import net.minecraft.world.inventory.ClickType;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 import dev.southside.utils.InventoryUtils;
 import dev.southside.utils.ElapsedTimer;
 

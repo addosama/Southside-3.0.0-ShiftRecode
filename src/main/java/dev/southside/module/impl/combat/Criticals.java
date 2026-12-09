@@ -8,7 +8,7 @@ import dev.southside.event.events.EntityEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
 import dev.southside.utils.EnchantmentUtils;
-import dev.southside.utils.ModeValue;
+import dev.southside.module.values.impl.ModeValue;
 import dev.southside.utils.MovementFreezeManager;
 import net.minecraft.client.Minecraft;
 import net.minecraft.network.protocol.game.ServerboundSetCarriedItemPacket;

@@ -4,12 +4,12 @@ import dev.southside.event.EventTarget;
 import dev.southside.event.events.DrawContextEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.module.values.BooleanValue;
-import dev.southside.utils.HudValue;
+import dev.southside.module.values.impl.BooleanValue;
+import dev.southside.module.values.impl.HudValue;
 import dev.southside.utils.StickerHud;
 import dev.southside.utils.OneConfigFonts;
 import dev.southside.utils.NanoVGHelper;
-import dev.southside.utils.StringValue;
+import dev.southside.module.values.impl.StringValue;
 
 public class HUD extends Module {
    public final BooleanValue hotbar = new BooleanValue("Hotbar", true);

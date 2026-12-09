@@ -5,7 +5,7 @@ import dev.southside.event.EventTarget;
 import dev.southside.event.events.ClientWorldEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import java.util.ArrayList;
 import java.util.List;
 import net.minecraft.util.Mth;

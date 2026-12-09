@@ -5,7 +5,7 @@ import dev.southside.event.events.ClientPlayerEntityEvent;
 import dev.southside.event.events.DirectionEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import java.util.HashMap;
 import java.util.Map;
 import net.minecraft.network.protocol.game.ClientboundSetScorePacket;

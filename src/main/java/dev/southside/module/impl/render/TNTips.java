@@ -1,6 +1,5 @@
 package dev.southside.module.impl.render;
 
-import com.mojang.blaze3d.vertex.PoseStack;
 import dev.southside.event.EventTarget;
 import dev.southside.event.Stage;
 import dev.southside.event.events.ClientWorldEvent;
@@ -8,9 +7,9 @@ import dev.southside.event.events.DrawContextEvent;
 import dev.southside.event.events.StateEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.render.ProjectionUtils;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 import java.util.HashSet;
 import java.util.Set;
 import net.minecraft.client.gui.GuiGraphics;

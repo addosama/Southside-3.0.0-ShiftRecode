@@ -6,7 +6,7 @@ import dev.southside.event.events.ClientWorldEvent;
 import dev.southside.event.events.StateEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.utils.BedTracker;
 import dev.southside.utils.IText;
 import dev.southside.utils.player.ReportUtils;

@@ -1,13 +1,12 @@
 package dev.southside.gui.hud;
 
 import cc.polyfrost.oneconfig.hud.Hud;
-import com.mojang.blaze3d.vertex.PoseStack;
 import dev.southside.Southside;
 import dev.southside.patch.McAccess;
 import net.minecraft.client.gui.Gui;
 import dev.southside.module.ModuleManager;
 import dev.southside.module.impl.render.ScoreBoard;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.render.UIMatrixStack;
 import dev.southside.utils.NanoVGHelper;
 import net.minecraft.client.gui.Font;

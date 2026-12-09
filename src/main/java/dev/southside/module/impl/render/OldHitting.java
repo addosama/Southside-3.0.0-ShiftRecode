@@ -4,11 +4,11 @@ import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.math.Axis;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.module.values.BooleanValue;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.BooleanValue;
+import dev.southside.module.values.impl.NumberValue;
 import net.minecraft.util.Mth;
 import net.minecraft.world.entity.HumanoidArm;
-import dev.southside.utils.ModeValue;
+import dev.southside.module.values.impl.ModeValue;
 import org.joml.Quaternionf;
 import org.joml.Vector3f;
 

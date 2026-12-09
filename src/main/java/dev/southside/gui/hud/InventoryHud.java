@@ -1,11 +1,10 @@
 package dev.southside.gui.hud;
 
 import cc.polyfrost.oneconfig.hud.Hud;
-import com.mojang.blaze3d.vertex.PoseStack;
 import dev.southside.module.impl.render.InventoryHUD;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.render.UIMatrixStack;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.item.ItemStack;

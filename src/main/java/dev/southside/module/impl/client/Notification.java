@@ -7,7 +7,7 @@ import dev.southside.utils.EaseInOutCubicAnimation;
 import dev.southside.utils.OneConfigSvgs;
 import dev.southside.utils.GuiUtils;
 import dev.southside.utils.OneConfigIcon;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 import dev.southside.utils.UiAnimation;
 import dev.southside.utils.OneConfigScreen;
 

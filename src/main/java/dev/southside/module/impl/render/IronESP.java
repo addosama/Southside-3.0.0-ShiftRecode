@@ -1,17 +1,16 @@
 package dev.southside.module.impl.render;
 
 import cc.polyfrost.oneconfig.config.core.OneColor;
-import com.mojang.blaze3d.vertex.PoseStack;
 import dev.southside.event.EventTarget;
 import dev.southside.event.events.CameraEvent;
 import dev.southside.event.events.DrawContextEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.render.ProjectionUtils;
-import dev.southside.utils.ColorValue;
+import dev.southside.module.values.impl.ColorValue;
 import dev.southside.utils.BoxMeshRenderer;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 import java.awt.Color;
 import java.util.ArrayList;
 import java.util.List;

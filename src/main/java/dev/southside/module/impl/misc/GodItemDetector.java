@@ -13,7 +13,7 @@ import dev.southside.module.impl.client.Notification;
 import dev.southside.utils.EaseInOutCubicAnimation;
 import dev.southside.utils.EntityTargetUtils;
 import dev.southside.utils.OneConfigIcon;
-import dev.southside.utils.ModeValue;
+import dev.southside.module.values.impl.ModeValue;
 import dev.southside.utils.FakePlayerEntity;
 import dev.southside.utils.OneConfigScreen;
 import java.util.HashMap;

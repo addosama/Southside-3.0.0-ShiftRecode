@@ -6,8 +6,8 @@ import dev.southside.module.Category;
 import dev.southside.module.Module;
 import dev.southside.utils.OneConfigFonts;
 import dev.southside.utils.NanoVGHelper;
-import dev.southside.utils.NumberValue;
-import dev.southside.utils.StringValue;
+import dev.southside.module.values.impl.NumberValue;
+import dev.southside.module.values.impl.StringValue;
 
 public class FakerVSBin extends Module {
    public final StringValue scrollText = new StringValue(

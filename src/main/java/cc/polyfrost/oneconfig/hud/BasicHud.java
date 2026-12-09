@@ -1,11 +1,11 @@
 package cc.polyfrost.oneconfig.hud;
 
 import cc.polyfrost.oneconfig.config.core.OneColor;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.render.UIMatrixStack;
-import dev.southside.utils.ColorValue;
+import dev.southside.module.values.impl.ColorValue;
 import dev.southside.utils.NanoVGHelper;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 import net.minecraft.client.gui.GuiGraphics;
 
 public abstract class BasicHud extends Hud {

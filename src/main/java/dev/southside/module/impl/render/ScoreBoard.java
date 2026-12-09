@@ -3,8 +3,8 @@ package dev.southside.module.impl.render;
 import dev.southside.gui.hud.ScoreBoardHud;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.utils.HudValue;
-import dev.southside.utils.ModeValue;
+import dev.southside.module.values.impl.HudValue;
+import dev.southside.module.values.impl.ModeValue;
 
 public class ScoreBoard extends Module {
    public final ModeValue style = new ModeValue("Style", "Modern", "Modern", "Vanilla", "Simple");

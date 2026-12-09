@@ -7,7 +7,7 @@ import dev.southside.module.impl.client.ClientSettings;
 import dev.southside.nanovg.NanoFontRenderer;
 import dev.southside.utils.NanoFontManager;
 import dev.southside.utils.IMinecraft;
-import dev.southside.utils.ModeValue;
+import dev.southside.module.values.impl.ModeValue;
 import dev.southside.utils.SmoothFloat;
 import java.awt.Color;
 import java.util.ArrayList;
@@ -23,11 +23,9 @@ import org.lwjgl.nanovg.NVGColor;
 import org.lwjgl.nanovg.NVGPaint;
 import org.lwjgl.nanovg.NanoVG;
 import org.lwjgl.opengl.GL11C;
-import org.lwjgl.opengl.GL13C;
 import org.lwjgl.opengl.GL14C;
 import org.lwjgl.opengl.GL20C;
 import org.lwjgl.opengl.GL30C;
-import org.lwjgl.opengl.GL33C;
 
 public class ProgressBarOverlay implements IMinecraft {
    private static final float DEFAULT_FLOAT = 200.0F;

@@ -10,7 +10,7 @@ import dev.southside.event.events.StateEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
 import dev.southside.module.impl.misc.AntiBot;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ConcurrentMap;
 import net.minecraft.client.multiplayer.ClientLevel;

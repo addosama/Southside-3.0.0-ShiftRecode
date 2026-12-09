@@ -2,7 +2,7 @@ package dev.southside.module.impl.render;
 
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.utils.HudValue;
+import dev.southside.module.values.impl.HudValue;
 import dev.southside.utils.RenderTestHud;
 
 public class RenderTest extends Module {

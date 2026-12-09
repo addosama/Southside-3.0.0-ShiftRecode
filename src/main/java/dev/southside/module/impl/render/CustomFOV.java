@@ -4,7 +4,7 @@ import dev.southside.event.EventTarget;
 import dev.southside.event.events.FovMultiplierEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 
 public class CustomFOV extends Module {
    public final NumberValue fov = new NumberValue("FOV", 90, 10, 300, 1);

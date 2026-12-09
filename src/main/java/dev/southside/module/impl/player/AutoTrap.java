@@ -10,7 +10,7 @@ import dev.southside.module.impl.combat.KillAura;
 import dev.southside.module.impl.world.Scaffold;
 import dev.southside.utils.BoxRaytraceUtils;
 import dev.southside.utils.EntityTargetUtils;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 import dev.southside.utils.BlockRotationHelper;
 import dev.southside.utils.RotationManager;
 import java.util.ArrayList;

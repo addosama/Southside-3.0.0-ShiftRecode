@@ -2,7 +2,7 @@ package dev.southside.module.impl.client;
 
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 
 public class Targets extends Module {
    public static Targets INSTANCE;

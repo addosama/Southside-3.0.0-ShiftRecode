@@ -1,9 +1,8 @@
 package dev.southside.gui.hud;
 
 import cc.polyfrost.oneconfig.hud.Hud;
-import com.mojang.blaze3d.vertex.PoseStack;
 import dev.southside.module.impl.world.Scaffold;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.render.UIMatrixStack;
 import dev.southside.utils.SlotIndexMapper;
 import java.util.ArrayList;

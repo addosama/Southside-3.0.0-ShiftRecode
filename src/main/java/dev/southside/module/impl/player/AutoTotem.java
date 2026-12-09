@@ -11,7 +11,7 @@ import net.minecraft.network.protocol.game.ServerboundPlayerActionPacket;
 import net.minecraft.network.protocol.game.ServerboundPlayerActionPacket.Action;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.item.Items;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 
 public class AutoTotem extends Module {
    public final NumberValue health = new NumberValue("Health", 3, 0, 20);

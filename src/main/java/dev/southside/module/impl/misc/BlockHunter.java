@@ -8,7 +8,7 @@ import dev.southside.event.events.ClientWorldEvent;
 import dev.southside.event.events.DirectionEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.utils.ColorValue;
+import dev.southside.module.values.impl.ColorValue;
 import dev.southside.utils.BoxMeshRenderer;
 import dev.southside.utils.IText;
 import java.awt.Color;

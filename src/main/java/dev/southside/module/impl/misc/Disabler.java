@@ -10,7 +10,7 @@ import dev.southside.module.Category;
 import dev.southside.module.Module;
 import dev.southside.module.ModuleManager;
 import dev.southside.module.impl.player.NoFall;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.utils.SpeedThresholdCheck;
 import dev.southside.utils.PacketUtils;
 import dev.southside.utils.IText;

@@ -1,6 +1,7 @@
-package dev.southside.module.values;
+package dev.southside.module.values.impl;
 
 import cc.polyfrost.oneconfig.config.data.OptionType;
+import dev.southside.module.values.Value;
 
 public class BooleanValue extends Value<Boolean> {
    private final String description;

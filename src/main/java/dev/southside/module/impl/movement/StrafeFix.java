@@ -2,8 +2,8 @@ package dev.southside.module.impl.movement;
 
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.module.values.BooleanValue;
-import dev.southside.utils.ModeValue;
+import dev.southside.module.values.impl.BooleanValue;
+import dev.southside.module.values.impl.ModeValue;
 import dev.southside.utils.rotation.MoveFixMode;
 
 public class StrafeFix extends Module {

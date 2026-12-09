@@ -3,7 +3,7 @@ package dev.southside.module.impl.misc;
 import dev.southside.Southside;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import java.awt.Color;
 import java.awt.Font;
 import java.awt.Graphics2D;

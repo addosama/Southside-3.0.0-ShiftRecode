@@ -3,8 +3,8 @@ package dev.southside.module.impl.render;
 import cc.polyfrost.oneconfig.config.core.OneColor;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.utils.ColorValue;
-import dev.southside.utils.StringValue;
+import dev.southside.module.values.impl.ColorValue;
+import dev.southside.module.values.impl.StringValue;
 
 public class NameProtect extends Module {
    public final StringValue replacementName = new StringValue("Name", "请输入文本", false, false, "", 1, "Hidden");

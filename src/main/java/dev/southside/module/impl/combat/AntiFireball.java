@@ -7,7 +7,7 @@ import dev.southside.event.events.XEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
 import dev.southside.module.impl.movement.LongJump;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import java.util.Optional;
 import java.util.stream.StreamSupport;
 import net.minecraft.world.InteractionHand;

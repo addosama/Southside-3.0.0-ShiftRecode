@@ -5,7 +5,7 @@ import dev.southside.event.events.ClientWorldEvent;
 import dev.southside.event.events.DisableRotationEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.utils.LoadedBlockEntityIterator;
 import dev.southside.utils.PacketUtils;
 import dev.southside.utils.IText;

@@ -1,7 +1,8 @@
-package dev.southside.utils;
+package dev.southside.module.values.impl;
 
 import cc.polyfrost.oneconfig.config.data.OptionType;
 import dev.southside.module.values.Value;
+import dev.southside.utils.OneKeyBind;
 import org.jetbrains.annotations.NotNull;
 
 public class KeyBindValue extends Value<OneKeyBind> {

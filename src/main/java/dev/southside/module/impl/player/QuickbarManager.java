@@ -7,7 +7,7 @@ import dev.southside.event.events.XEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
 import dev.southside.utils.MillisTimer;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 import dev.southside.utils.InventoryUtils;
 import java.util.NoSuchElementException;
 import java.util.function.Predicate;

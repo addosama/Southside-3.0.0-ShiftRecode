@@ -1,12 +1,12 @@
 package cc.polyfrost.oneconfig.hud;
 
 import cc.polyfrost.oneconfig.config.core.OneColor;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.render.UIMatrixStack;
-import dev.southside.utils.ColorValue;
+import dev.southside.module.values.impl.ColorValue;
 import dev.southside.utils.OneConfigTextRenderer;
-import dev.southside.utils.ModeValue;
-import dev.southside.utils.StringValue;
+import dev.southside.module.values.impl.ModeValue;
+import dev.southside.module.values.impl.StringValue;
 import java.util.List;
 import net.minecraft.client.gui.GuiGraphics;
 

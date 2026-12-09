@@ -1,16 +1,16 @@
 package cc.polyfrost.oneconfig.hud;
 
 import cc.polyfrost.oneconfig.config.Config;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.render.UIMatrixStack;
 import dev.southside.utils.HudPosition;
 import dev.southside.utils.OneConfigPlatform;
 import net.minecraft.client.gui.GuiGraphics;
 import dev.southside.utils.IMinecraft;
 import dev.southside.utils.ConfigField;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 import dev.southside.utils.OneConfigGui;
-import dev.southside.utils.ButtonValue;
+import dev.southside.module.values.impl.ButtonValue;
 
 public abstract class Hud implements IMinecraft {
    public ButtonValue resetPosition = new ButtonValue("Reset Position", "Reset", "Reset HUD to default position", 1, this::resetPosition);

@@ -6,10 +6,10 @@ import dev.southside.event.Stage;
 import dev.southside.event.events.StateEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.render.ProgressBarOverlay;
 import dev.southside.utils.TimerSpeedManager;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 import org.lwjgl.glfw.GLFW;
 
 public class Timer extends Module {

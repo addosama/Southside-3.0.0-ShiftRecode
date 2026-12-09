@@ -6,7 +6,7 @@ import dev.southside.event.events.CameraEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
 import dev.southside.module.impl.player.Stuck;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.utils.BoxMeshRenderer;
 import dev.southside.utils.misc.BezierUtil;
 import java.awt.Color;

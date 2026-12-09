@@ -11,7 +11,7 @@ import dev.southside.utils.HudCore;
 import dev.southside.utils.HudDragOffset;
 import dev.southside.utils.HudPosition;
 import dev.southside.utils.HudSnapLine;
-import dev.southside.utils.HudValue;
+import dev.southside.module.values.impl.HudValue;
 import dev.southside.utils.IGameRendererExt;
 import dev.southside.utils.IPauseControlScreen;
 import dev.southside.utils.MathClampUtils;

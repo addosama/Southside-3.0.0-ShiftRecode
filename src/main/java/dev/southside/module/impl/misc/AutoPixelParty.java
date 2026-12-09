@@ -6,7 +6,7 @@ import dev.southside.event.events.ClientWorldEvent;
 import dev.southside.event.events.StateEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 import dev.southside.utils.misc.AIWalkController;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ExecutorService;

@@ -6,7 +6,7 @@ import dev.southside.event.events.ButtonEvent;
 import dev.southside.event.events.DisableRotationEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.utils.ModeValue;
+import dev.southside.module.values.impl.ModeValue;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.item.Items;

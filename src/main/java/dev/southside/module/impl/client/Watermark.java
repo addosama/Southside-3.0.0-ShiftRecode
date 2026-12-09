@@ -3,9 +3,9 @@ package dev.southside.module.impl.client;
 import dev.southside.gui.hud.WatermarkHud;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.utils.HudValue;
-import dev.southside.utils.ModeValue;
-import dev.southside.utils.StringValue;
+import dev.southside.module.values.impl.HudValue;
+import dev.southside.module.values.impl.ModeValue;
+import dev.southside.module.values.impl.StringValue;
 
 public class Watermark extends Module {
    public final ModeValue style = new ModeValue("Style", new String[]{"Southside", "Southside", "SigmaJello", "Old", "Retro"}, "Watermark Style", 1, 0);

@@ -3,7 +3,7 @@ package dev.southside.module.impl.misc;
 import dev.southside.Southside;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.utils.ModeValue;
+import dev.southside.module.values.impl.ModeValue;
 import java.util.Objects;
 import net.minecraft.client.multiplayer.PlayerInfo;
 import net.minecraft.world.entity.Entity;

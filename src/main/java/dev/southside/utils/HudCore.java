@@ -4,6 +4,7 @@ import cc.polyfrost.oneconfig.config.elements.BasicOption;
 import cc.polyfrost.oneconfig.hud.Hud;
 import dev.southside.event.EventTarget;
 import dev.southside.event.events.DrawContextEvent;
+import dev.southside.module.values.impl.HudValue;
 import dev.southside.render.UIMatrixStack;
 import java.util.ArrayList;
 import java.util.concurrent.ConcurrentHashMap;

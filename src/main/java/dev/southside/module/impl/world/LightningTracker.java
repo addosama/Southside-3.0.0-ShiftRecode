@@ -6,7 +6,7 @@ import dev.southside.event.events.DirectionEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
 import dev.southside.module.impl.client.Notification;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.utils.EaseInOutCubicAnimation;
 import dev.southside.utils.OneConfigScreen;
 import net.minecraft.network.protocol.game.ClientboundAddEntityPacket;

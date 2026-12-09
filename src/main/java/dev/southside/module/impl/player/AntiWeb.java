@@ -5,7 +5,7 @@ import dev.southside.event.Stage;
 import dev.southside.event.events.StateEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.BlockPos.MutableBlockPos;
 import net.minecraft.world.item.Item;

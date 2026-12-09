@@ -14,7 +14,7 @@ import dev.southside.event.events.StateEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
 import dev.southside.module.impl.world.Scaffold;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.utils.InteractionStateFlags;
 import dev.southside.utils.BlinkUtils;
 import dev.southside.utils.MovementMathUtils;

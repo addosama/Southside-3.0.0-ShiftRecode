@@ -9,14 +9,14 @@ import dev.southside.event.events.EntityEvent;
 import dev.southside.event.events.XEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.utils.ValuePair;
 import net.minecraft.util.Mth;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.item.enchantment.Enchantments;
 import dev.southside.utils.EnchantmentUtils;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 import dev.southside.utils.RotationManager;
 import dev.southside.utils.Rotation;
 

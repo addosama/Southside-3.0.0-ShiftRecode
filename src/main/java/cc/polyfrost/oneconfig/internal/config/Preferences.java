@@ -1,18 +1,18 @@
 package cc.polyfrost.oneconfig.internal.config;
 
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.utils.InternalConfig;
-import dev.southside.utils.KeyBindValue;
+import dev.southside.module.values.impl.KeyBindValue;
 import dev.southside.utils.IBlurHandler;
 import dev.southside.utils.OneConfigPlatform;
 import dev.southside.utils.OneKeyBind;
 import dev.southside.utils.ConfigField;
-import dev.southside.utils.NumberValue;
-import dev.southside.utils.IntegerValue;
-import dev.southside.utils.ModeValue;
+import dev.southside.module.values.impl.NumberValue;
+import dev.southside.module.values.impl.IntegerValue;
+import dev.southside.module.values.impl.ModeValue;
 import dev.southside.utils.TickDelayTask;
 import dev.southside.utils.OneConfigGui;
-import dev.southside.utils.ButtonValue;
+import dev.southside.module.values.impl.ButtonValue;
 
 public class Preferences extends InternalConfig {
    public static Preferences INSTANCE;

@@ -6,15 +6,15 @@ import dev.southside.event.EventTarget;
 import dev.southside.event.events.CameraEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.utils.ColorValue;
+import dev.southside.module.values.impl.ColorValue;
 import dev.southside.utils.WorldBlockEntityUtils;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.ChestBlockEntity;
 import net.minecraft.world.phys.AABB;
 import dev.southside.utils.BoxMeshRenderer;
-import dev.southside.utils.NumberValue;
-import dev.southside.utils.ModeValue;
+import dev.southside.module.values.impl.NumberValue;
+import dev.southside.module.values.impl.ModeValue;
 import dev.southside.utils.ChestTracker;
 
 public class ChestESP extends Module {

@@ -4,7 +4,7 @@ import dev.southside.event.EventTarget;
 import dev.southside.event.events.ClientPlayerEntityEvent;
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.utils.NumberValue;
+import dev.southside.module.values.impl.NumberValue;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 

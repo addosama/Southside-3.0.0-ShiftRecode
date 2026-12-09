@@ -1,7 +1,7 @@
 package dev.southside.utils;
 
 import cc.polyfrost.oneconfig.hud.Hud;
-import dev.southside.module.values.BooleanValue;
+import dev.southside.module.values.impl.BooleanValue;
 import dev.southside.render.UIMatrixStack;
 import net.minecraft.client.gui.GuiGraphics;
 import net.minecraft.client.player.LocalPlayer;

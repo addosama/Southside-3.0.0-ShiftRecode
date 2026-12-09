@@ -2,8 +2,8 @@ package dev.southside.module.impl.client;
 
 import dev.southside.module.Category;
 import dev.southside.module.Module;
-import dev.southside.utils.NumberValue;
-import dev.southside.utils.ModeValue;
+import dev.southside.module.values.impl.NumberValue;
+import dev.southside.module.values.impl.ModeValue;
 
 public class ClientSettings extends Module {
    public static final ModeValue soundStyle;
